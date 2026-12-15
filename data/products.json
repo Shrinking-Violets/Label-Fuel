@@ -1,0 +1,183 @@
+[
+  {
+    "name": "Dark Chocolate Almond Protein Bar",
+    "serving_g": 60.0,
+    "carbs_g": 22.0,
+    "sugar_g": 6.0,
+    "fiber_g": 5.1,
+    "fat_g": 9.0,
+    "protein_g": 20.0,
+    "sodium_mg": 180.0,
+    "caffeine_mg": 12.0,
+    "ingredients": [
+      "Whey Protein Isolate",
+      "Roasted Almonds",
+      "Chicory Root Fiber",
+      "Dark Chocolate Chips",
+      "Cocoa Powder",
+      "Sea Salt"
+    ]
+  },
+  {
+    "name": "Cold Brew Oat Milk Latte (Can)",
+    "serving_g": 250.0,
+    "carbs_g": 16.0,
+    "sugar_g": 7.0,
+    "fiber_g": 1.5,
+    "fat_g": 3.5,
+    "protein_g": 2.5,
+    "sodium_mg": 115.0,
+    "caffeine_mg": 140.0,
+    "ingredients": [
+      "Brewed Arabica Coffee",
+      "Water",
+      "Gluten-Free Oats",
+      "Cane Sugar",
+      "Sunflower Oil",
+      "Sea Salt"
+    ]
+  },
+  {
+    "name": "Plain Greek Yogurt Cup",
+    "serving_g": 170.0,
+    "carbs_g": 6.0,
+    "sugar_g": 6.0,
+    "fiber_g": 0.0,
+    "fat_g": 0.0,
+    "protein_g": 18.0,
+    "sodium_mg": 65.0,
+    "caffeine_mg": 0.0,
+    "ingredients": [
+      "Cultured Pasteurized Nonfat Milk",
+      "Live and Active Yogurt Cultures"
+    ]
+  },
+  {
+    "name":"Amul Dark Chocolate",
+    "serving_g":10,
+    "carbs_g": 28.4,
+    "sugar_g": 1.2,
+    "fiber_g": 0.0,
+    "fat_g": 40.8,
+    "protein_g": 14.7,
+    "sodium_mg": 60.0,
+    "caffeine_mg": 0.0,
+    "ingredients": ["Cocoa solids", "emulsifiers(322,476)"]
+  },
+  {
+    "name": "Low-Fat Paneer (Cottage Cheese)",
+    "serving_g": 100.0,
+    "carbs_g": 3.5,
+    "sugar_g": 2.0,
+    "fiber_g": 0.0,
+    "fat_g": 11.0,
+    "protein_g": 20.0,
+    "sodium_mg": 35.0,
+    "caffeine_mg": 0.0,
+    "ingredients": [
+      "Pasteurized Toned Milk",
+      "Citric Acid"
+    ]
+  },
+  {
+    "name": "Unflavored Whey Protein Concentrate (1 Scoop)",
+    "serving_g": 33.0,
+    "carbs_g": 2.5,
+    "sugar_g": 1.8,
+    "fiber_g": 0.0,
+    "fat_g": 2.0,
+    "protein_g": 24.0,
+    "sodium_mg": 60.0,
+    "caffeine_mg": 0.0,
+    "ingredients": [
+      "Whey Protein Concentrate",
+      "Sunflower Lecithin"
+    ]
+  },
+  {
+    "name": "Classic Dahi / Curd Bowl",
+    "serving_g": 200.0,
+    "carbs_g": 9.0,
+    "sugar_g": 9.0,
+    "fiber_g": 0.0,
+    "fat_g": 6.2,
+    "protein_g": 7.0,
+    "sodium_mg": 95.0,
+    "caffeine_mg": 0.0,
+    "ingredients": [
+      "Pasteurized Standardized Milk",
+      "Active Lactic Cultures"
+    ]
+  },
+  {
+    "name": "Peanut Butter Crunch Protein Bar",
+    "serving_g": 55.0,
+    "carbs_g": 21.0,
+    "sugar_g": 5.5,
+    "fiber_g": 4.5,
+    "fat_g": 8.5,
+    "protein_g": 18.0,
+    "sodium_mg": 195.0,
+    "caffeine_mg": 0.0,
+    "ingredients": [
+      "Whey Protein Blend",
+      "Roasted Peanuts",
+      "Oligofructose Fiber",
+      "Dates",
+      "Cocoa Butter",
+      "Sea Salt"
+    ]
+  },
+  {
+    "name": "Pea & Brown Rice Plant Protein (1 Scoop)",
+    "serving_g": 35.0,
+    "carbs_g": 3.0,
+    "sugar_g": 0.5,
+    "fiber_g": 1.5,
+    "fat_g": 1.8,
+    "protein_g": 25.0,
+    "sodium_mg": 240.0,
+    "caffeine_mg": 0.0,
+    "ingredients": [
+      "Pea Protein Isolate",
+      "Brown Rice Protein",
+      "Natural Vanilla Flavor",
+      "Monk Fruit Extract"
+    ]
+  },
+  {
+    "name": "High-Protein Skyr Yogurt Cup",
+    "serving_g": 150.0,
+    "carbs_g": 6.5,
+    "sugar_g": 5.0,
+    "fiber_g": 0.0,
+    "fat_g": 0.5,
+    "protein_g": 16.5,
+    "sodium_mg": 55.0,
+    "caffeine_mg": 0.0,
+    "ingredients": [
+      "Cultured Skim Milk",
+      "Live Yogurt Cultures"
+    ]
+  },
+  {
+    "name": "Mocha Espresso Protein Shake (RTD Bottle)",
+    "serving_g": 330.0,
+    "carbs_g": 8.0,
+    "sugar_g": 3.0,
+    "fiber_g": 2.0,
+    "fat_g": 3.0,
+    "protein_g": 26.0,
+    "sodium_mg": 210.0,
+    "caffeine_mg": 95.0,
+    "ingredients": [
+      "Water",
+      "Milk Protein Concentrate",
+      "Coffee Extract",
+      "Cocoa Powder",
+      "Soluble Corn Fiber",
+      "Sea Salt",
+      "Stevia Leaf Extract"
+    ]
+  }
+]
